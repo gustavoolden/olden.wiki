@@ -33,3 +33,8 @@
 1. {Passo 1}
 2. {Passo 2}
 3. {Passo 3}
+
+### Regra de negócio
+1. {Regra 1}
+2. {Regra 2}
+3. {Regra 3}
