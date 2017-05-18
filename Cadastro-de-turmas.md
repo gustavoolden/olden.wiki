@@ -1,40 +1,37 @@
 ### Nome
-{Nome do caso de uso}
+Cadastro de turmas 
 
 ### Descrição
-{Descrição do caso de uso}
+Efetuar cadastro de turmas no sistema
 
 ### Atores
-1. {Ator 1}
-2. {Ator 2}
+1. Secretaria
 
 ### Pré-condições
-1. {Pré-condição 1}
-2. {Pré-condição 2}
+2. Ter executado CDU [Cadastro de disciplina](https://github.com/gustavoolden/olden/wiki/Cadastro-de-disciplina)
 
 ### Fluxo principal
-1. {Fluxo 1}
-2. {Fluxo 2}
-3. {Fluxo 3}
+1. Usuário acessa o link "Cadastro de turmas"
+2. Sistema mostra consulta de turmas já cadastradas (Nome,Curso,Ano,Disciplina)
+3. Usuário clica no botão cadastrar
+4. Sistema abre a tela de cadastro (conforme protótipo em anexo)
+5. Usuário preenche as informações
+6. Usuário clica no botão "Salvar"
+7. Sistemas validar as regras de negócio (RN1)
+8. Sistema exibe mensagem "Informação salva com sucesso"
 
 ### Fluxos alternativos
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 7**
+1. Usuário não preenche o nome da turma
+2. Sistema valida RN1
+3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
 
 ### Estrutura de dados
-**{Entidade 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**TURMA**
+1. NOME
+2. ANO
+3. SALA
+4. [DISCIPLINA](https://github.com/gustavoolden/olden/wiki/Cadastro-de-disciplina)
 
 ### Regra de negócio
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. RN1 - Validar nome da turma {tamanho mínimo, não permitir duplicado}
