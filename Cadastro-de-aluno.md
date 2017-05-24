@@ -21,7 +21,7 @@ Efetuar cadastro de alunos no sistema
 8. Sistema exibe mensagem "Informação salva com sucesso"
 
 ### Estrutura de dados
-**TURMA**
+**ALUNO**
 1. NOME
 2. DATA DE NASCIMENTO
 3. TELEFONE
