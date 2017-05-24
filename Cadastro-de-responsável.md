@@ -8,11 +8,11 @@ Efetuar cadastro de responsáveis no sistema
 1. Secretaria
 
 ### Pré-condições
-2. Ter executado CDU [Cadastro de disciplina](https://github.com/gustavoolden/olden/wiki/Cadastro-de-disciplina)
+2. Ter executado CDU [Cadastro de turmas](https://github.com/gustavoolden/olden/wiki/Cadastro-de-turmas)
 
 ### Fluxo principal
-1. Usuário acessa o link "Cadastro de turmas"
-2. Sistema mostra consulta de turmas já cadastradas (Nome,Curso,Ano,Disciplina)
+1. Usuário acessa o link "Cadastro de responsável"
+2. Sistema mostra consulta de responsável já cadastradas (Nome,Telefone,Endereço,Turmas)
 3. Usuário clica no botão cadastrar
 4. Sistema abre a tela de cadastro (conforme protótipo em anexo)
 5. Usuário preenche as informações
@@ -22,16 +22,16 @@ Efetuar cadastro de responsáveis no sistema
 
 ### Fluxos alternativos
 **Alternativa ao passo 7**
-1. Usuário não preenche o nome da turma
+1. Usuário não selecionou as turmas
 2. Sistema valida RN1
-3. Sistema exibe mensagem "Nome da turma deve ter 5 caracteres"
+3. Sistema exibe mensagem "Selecione as turmas"
 
 ### Estrutura de dados
 **TURMA**
 1. NOME
-2. ANO
-3. SALA
-4. [DISCIPLINA](https://github.com/gustavoolden/olden/wiki/Cadastro-de-disciplina)
+2. TELEFONE
+3. ENDEREÇO
+4. [TURMAS](https://github.com/gustavoolden/olden/wiki/Cadastro-de-turmas)
 
 ### Regra de negócio
-1. RN1 - Validar nome da turma {tamanho mínimo, não permitir duplicado}
+1. RN1 - Validar a escolha das turmas {não deixar em branco}
