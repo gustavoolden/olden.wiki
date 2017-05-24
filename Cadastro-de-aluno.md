@@ -17,8 +17,7 @@ Efetuar cadastro de alunos no sistema
 4. Sistema abre a tela de cadastro (conforme protótipo em anexo)
 5. Usuário preenche as informações
 6. Usuário clica no botão "Salvar"
-7. Sistemas validar as regras de negócio (RN1)
-8. Sistema exibe mensagem "Informação salva com sucesso"
+7. Sistema exibe mensagem "Informação salva com sucesso"
 
 ### Estrutura de dados
 **ALUNO**
