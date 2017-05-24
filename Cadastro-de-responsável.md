@@ -1,8 +1,8 @@
 ### Nome
-Cadastro de turmas 
+Cadastro de responsável
 
 ### Descrição
-Efetuar cadastro de turmas no sistema
+Efetuar cadastro de responsáveis no sistema
 
 ### Atores
 1. Secretaria
