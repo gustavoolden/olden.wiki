@@ -24,7 +24,7 @@ Efetuar cadastro de disciplinas no sistema
 3. Sistema exibe mensagem "Digite o nome da disciplina"
 
 ### Estrutura de dados
-**TURMA**
+**DISCIPLINA**
 1. NOME
 2. CARGA HORÁRIA
 
