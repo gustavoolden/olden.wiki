@@ -11,7 +11,7 @@ Efetuar cadastro de professor no sistema
 2. Ter executado CDU [Cadastro de disciplina](https://github.com/gustavoolden/olden/wiki/Cadastro-de-disciplina)
 
 ### Fluxo principal
-1. Usuário acessa o link "Cadastro de turmas"
+1. Usuário acessa o link "Cadastro de professor"
 2. Sistema mostra consulta de professor já cadastradas (Nome,Telefone,Endereço,Disciplina)
 3. Usuário clica no botão cadastrar
 4. Sistema abre a tela de cadastro (conforme protótipo em anexo)
