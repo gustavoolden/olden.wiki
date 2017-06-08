@@ -24,7 +24,7 @@ Digitar notas das avaliações dos alunos
 3. Sistema exibe mensagem "Você esqueceu de dar nota para o(s) alunos {nomes dos alunos}"
 
 ### Estrutura de dados
-**AVALIAÇÃo**
+**AVALIAÇÃO**
 1. [ALUNO](https://github.com/gustavoolden/olden/wiki/Cadastro-de-aluno)
 2. NOTA
 
