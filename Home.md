@@ -10,5 +10,6 @@
 
 ### Acadêmico
 * [Enturmar aluno](https://github.com/gustavoolden/olden/wiki/Enturmar-aluno)
+* [Transferir aluno](https://github.com/gustavoolden/olden/wiki/Transferir-aluno)
 
 ### Relatório
