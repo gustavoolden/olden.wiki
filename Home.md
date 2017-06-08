@@ -9,5 +9,6 @@
 ### Financeiro
 
 ### Acadêmico
+* [Enturmar aluno](https://github.com/gustavoolden/olden/wiki/Enturmar-aluno)
 
 ### Relatório
