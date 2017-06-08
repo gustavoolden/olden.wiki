@@ -12,5 +12,6 @@
 * [Enturmar aluno](https://github.com/gustavoolden/olden/wiki/Enturmar-aluno)
 * [Transferir aluno](https://github.com/gustavoolden/olden/wiki/Transferir-aluno)
 * [Digitar notas das avaliações](https://github.com/gustavoolden/olden/wiki/Digitar-notas-das-avaliações)
+* [Digitar notas dos trabalhos](https://github.com/gustavoolden/olden/wiki/Digitar-notas-dos-trabalhos)
 
 ### Relatório
